@@ -56,3 +56,10 @@ TEST(WerdTest, wrong_guess) {
 	Werd game("Secret");
 	ASSERT_EQ(false, game.guess("Puzzle"));
 }
+
+// Tests whether guesses are being counted
+TEST(WerdTest, counting_guesses) {
+	Werd game("Secret");
+	game.guess("puzzle");
+	ASSERT_EQ(game.guesses(), 1);
+}
